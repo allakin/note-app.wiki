@@ -1,6 +1,6 @@
 # Easynote Support
 
-### Навигация:
+### Навигация по страницам:
 
 1. [Вопросы](https://www.google.com)
 
