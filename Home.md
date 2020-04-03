@@ -2,7 +2,7 @@
 
 ### Навигация по страницам:
 
-1. [Вопросы](https://www.google.com)
+1. [Частые воросы](https://github.com/allakin/note-app/wiki/Частые-вопросы)
 2. [Проблемы](https://www.google.com)
 3. [Контакты](https://www.google.com)
 
