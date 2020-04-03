@@ -5,7 +5,7 @@
 ### Навигация по страницам:
 
 1. [Частые воросы](https://github.com/allakin/note-app/wiki/Частые-вопросы)
-2. [Проблемы](https://www.google.com)
+2. [Проблемы](https://github.com/allakin/note-app/wiki/Проблемы)
 3. [Контакты](https://github.com/allakin/note-app/wiki/Контакты)
 
 
