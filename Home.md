@@ -1,6 +1,6 @@
 # Easynote Support
 
-# Что нового
+### Что нового
 
 ##### Easynote 1.02
 
