@@ -7,7 +7,8 @@
 1. [Частые вопросы](https://github.com/allakin/note-app/wiki/Частые-вопросы)
 2. [Проблемы](https://github.com/allakin/note-app/wiki/Проблемы)
 3. [Контакты](https://github.com/allakin/note-app/wiki/Контакты)
-4. [Политика безопасности](https://github.com/allakin/note-app/wiki/Политика-безопасности)
+
+## Приложение не работает
 
 ### Что нового:
 
