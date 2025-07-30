@@ -6,7 +6,6 @@
 
 1. [Частые вопросы](https://github.com/allakin/note-app/wiki/Частые-вопросы)
 2. [Проблемы](https://github.com/allakin/note-app/wiki/Проблемы)
-3. [Контакты](https://github.com/allakin/note-app/wiki/Контакты)
 
 ## !!!Приложение не работает!!!
 
