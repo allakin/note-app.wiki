@@ -8,7 +8,7 @@
 2. [Проблемы](https://github.com/allakin/note-app/wiki/Проблемы)
 3. [Контакты](https://github.com/allakin/note-app/wiki/Контакты)
 
-## Приложение не работает
+## !!!Приложение не работает!!!
 
 ### Что нового:
 
